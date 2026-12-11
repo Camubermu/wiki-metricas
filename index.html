@@ -1,0 +1,651 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wiki de métricas</title>
+<meta name="claude:search" content="Wiki ilustrada para tutores que explica cómo cuidar sus métricas: asistencia, retención, classwork y homework, y calidad pedagógica con AutoQA. Tiene secciones de colores con ilustraciones, tablas de metas, rutinas paso a paso, checklists que se pueden marcar y casos prácticos con respuesta. Funciona como guía de estudio o manual de buenas prácticas docentes.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1424);--ink:light-dark(#18213a,#eef1fa);--soft:light-dark(#5a6482,#aab3cc);--line:light-dark(#e3e7f2,#263050);--card:light-dark(#ffffff,#171e33);--brand:#2b6bf0;--sun:#ffc93c;--coral:#ff5a5f;--att:#2b8ef0;--ret:#22a55e;--cw:#f59e0b;--qa:#9b4df0;--att-t:light-dark(#e8f3ff,#13233d);--ret-t:light-dark(#e6f7ed,#112a1f);--cw-t:light-dark(#fff4dd,#2d2210);--qa-t:light-dark(#f3eaff,#241837)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Nunito,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Fredoka,Nunito,sans-serif;line-height:1.08;margin:0 0 .4em;font-weight:600}
+h2{font-size:clamp(32px,5vw,50px)}h3{font-size:clamp(21px,2.6vw,26px);margin-top:1.6em}
+p{margin:0 0 1em;max-width:68ch}strong{font-weight:800}
+.band{padding-block:clamp(36px,5vw,72px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.scroll{overflow-x:auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0!important;padding:3px 0!important;padding-inline-start:8em!important;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;font-weight:800;white-space:normal}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+
+<style>
+nav.top{position:sticky;top:0;z-index:10;background:var(--brand);color:#fff;padding-inline:max(5vw,16px)}
+nav.top .wrap{display:flex;align-items:center;gap:18px;min-height:60px}
+nav.top b{font-family:Fredoka,sans-serif;font-size:20px;font-weight:600;white-space:nowrap}
+nav.top .scroll{display:flex;gap:6px;flex:1;scrollbar-width:none}
+nav.top a{color:#fff;text-decoration:none;padding:9px 14px;border-radius:999px;font-weight:700;font-size:15px;white-space:nowrap;flex:none}
+nav.top a:hover,nav.top a:focus-visible{background:rgba(255,255,255,.18);outline:none}
+nav.top a.on{background:#fff;color:var(--brand)}
+@media(max-width:700px){nav.top b{display:none}}
+</style>
+<nav class="top"><div class="wrap"><b>Wiki de métricas</b><div class="scroll">
+<a href="#inicio">Inicio</a><a href="#asistencia">Asistencia</a><a href="#retencion">Retención</a><a href="#tareas">CW y HW</a><a href="#qa">AutoQA</a><a href="#amazing">Clase Amazing</a><a href="#casos">Casos prácticos</a>
+</div></div></nav>
+
+<style>
+.hero{background:var(--brand);color:#fff;padding-top:clamp(28px,4vw,56px)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(20px,4vw,56px);align-items:center}
+.hero h1{font-size:clamp(38px,6vw,64px);margin-bottom:.3em}
+.hero p{font-size:clamp(17px,1.6vw,20px);color:#e6eeff}
+.hero .pill{display:inline-block;background:var(--sun);color:#2a2300;font-weight:800;border-radius:999px;padding:6px 14px;font-size:14px;margin-bottom:16px}
+.hero svg{width:100%;height:auto;display:block}
+.go{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.go a{background:#fff;color:var(--brand);font-weight:800;text-decoration:none;padding:12px 20px;border-radius:14px;min-height:44px}
+.go a.alt{background:transparent;color:#fff;box-shadow:inset 0 0 0 2px rgba(255,255,255,.6)}
+@media(max-width:820px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<header class="band hero" id="inicio"><div class="wrap">
+<div>
+<span class="pill">Seguimiento por métrica</span>
+<h1>Cuida tus métricas, cuida a tus estudiantes</h1>
+<p>Todo lo que necesitas saber sobre asistencia, retención, tareas y calidad de clase, explicado sin rodeos. Cada métrica cuenta la historia de un estudiante que quiere volver a tu próxima clase.</p>
+<div class="go"><a href="#esencial">Lo esencial en 1 minuto</a><a class="alt" href="#amazing">Guía de la clase Amazing</a></div>
+</div>
+<svg viewBox="0 0 560 420" role="img" aria-label="Un tutor dando clase en su laptop rodeado de cuatro medidores: asistencia, retención, tareas y calidad">
+<defs><linearGradient id="scr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eaf2ff"/><stop offset="1" stop-color="#cfe0ff"/></linearGradient></defs>
+<ellipse cx="280" cy="392" rx="230" ry="18" fill="#1d4fc4"/>
+<rect x="120" y="120" width="320" height="210" rx="16" fill="#0d1b3e"/>
+<rect x="134" y="134" width="292" height="182" rx="8" fill="url(#scr)"/>
+<rect x="90" y="330" width="380" height="22" rx="11" fill="#c9d6f2"/><rect x="90" y="344" width="380" height="8" rx="4" fill="#9fb2db"/>
+<g><rect x="146" y="146" width="132" height="80" rx="8" fill="#fff"/><circle cx="212" cy="178" r="17" fill="#ffb98a"/><path d="M190 226c2-22 42-22 44 0z" fill="#2b6bf0"/><path d="M195 172c2-14 32-16 34 0-6-5-26-6-34 0z" fill="#3a2a1e"/></g>
+<g><rect x="284" y="146" width="132" height="80" rx="8" fill="#fff"/><circle cx="350" cy="180" r="16" fill="#e3a074"/><path d="M328 226c2-21 42-21 44 0z" fill="#22a55e"/><path d="M334 176c0-16 32-18 32 0-8-8-24-8-32 0z" fill="#111"/></g>
+<g><rect x="146" y="232" width="132" height="74" rx="8" fill="#fff"/><circle cx="212" cy="262" r="15" fill="#f5c9a6"/><path d="M191 306c2-20 40-20 42 0z" fill="#f59e0b"/><path d="M197 258c4-14 28-14 30 2l-6-8-18 0z" fill="#c0392b"/></g>
+<g><rect x="284" y="232" width="132" height="74" rx="8" fill="#fff"/><circle cx="350" cy="262" r="15" fill="#c98b5e"/><path d="M329 306c2-20 40-20 42 0z" fill="#9b4df0"/><path d="M336 256c2-12 26-12 28 0z" fill="#2d1b0e"/></g>
+<g transform="translate(70 70)"><circle r="46" fill="#fff"/><path d="M-32 12a34 34 0 1 1 64 0" fill="none" stroke="#e3e7f2" stroke-width="10" stroke-linecap="round"/><path d="M-32 12a34 34 0 0 1 52-34" fill="none" stroke="#2b8ef0" stroke-width="10" stroke-linecap="round"/><text y="10" text-anchor="middle" font-family="Fredoka" font-weight="600" font-size="20" fill="#18213a">80%</text><text y="30" text-anchor="middle" font-family="Nunito" font-weight="800" font-size="11" fill="#5a6482">asistencia</text></g>
+<g transform="translate(490 80)"><circle r="46" fill="#fff"/><rect x="-28" y="4" width="14" height="16" rx="3" fill="#22a55e"/><rect x="-7" y="-8" width="14" height="28" rx="3" fill="#22a55e"/><rect x="14" y="-20" width="14" height="40" rx="3" fill="#22a55e"/><text y="34" text-anchor="middle" font-family="Nunito" font-weight="800" font-size="11" fill="#5a6482">retención</text></g>
+<g transform="translate(62 260)"><circle r="44" fill="#fff"/><rect x="-18" y="-24" width="36" height="44" rx="5" fill="#fff4dd" stroke="#f59e0b" stroke-width="3"/><path d="M-9-8l6 6 12-12" fill="none" stroke="#f59e0b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M-10 8h20" stroke="#f59e0b" stroke-width="3" stroke-linecap="round"/><text y="34" text-anchor="middle" font-family="Nunito" font-weight="800" font-size="11" fill="#5a6482">CW y HW</text></g>
+<g transform="translate(500 270)"><circle r="44" fill="#fff"/><path d="M0-26l7 15 16 2-12 11 3 16-14-8-14 8 3-16-12-11 16-2z" fill="#ffc93c" stroke="#e0a800" stroke-width="2"/><text y="34" text-anchor="middle" font-family="Nunito" font-weight="800" font-size="11" fill="#5a6482">AutoQA</text></g>
+<path d="M112 92q30 20 40 46M446 104q-14 18-22 36M104 254q14-6 30-6M458 266q-14-4-30-2" fill="none" stroke="#fff" stroke-width="2.5" stroke-dasharray="4 6" opacity=".7"/>
+</svg>
+</div></header>
+
+<style>
+.ess{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:24px}
+.ess div{border-radius:20px;padding:22px;color:#fff}
+.ess big{display:block;font-family:Fredoka,sans-serif;font-size:clamp(32px,4vw,44px);line-height:1;margin-bottom:8px}
+.ess p{margin:0;font-size:16px}
+.ess h3{margin:0 0 6px;font-size:20px}
+@media(max-width:980px){.ess{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.ess{grid-template-columns:minmax(0,1fr)}}
+.lead{font-size:19px;color:var(--soft)}
+</style>
+<section class="band" id="esencial"><div class="wrap">
+<h2>Lo esencial en un minuto</h2>
+<p class="lead">Si solo lees esta parte, quédate con estas cuatro ideas. El resto del wiki las explica a fondo.</p>
+<div class="ess">
+<div style="background:var(--att)"><big>80%</big><h3>Asistencia</h3><p>Es el mínimo. La asistencia se marca sola: tu parte es contactar el mismo día a quien faltó.</p></div>
+<div style="background:var(--ret)"><big>3 cortes</big><h3>Retención</h3><p>Funciona como portero: un periodo en Malo lleva el rating final a Malo. Trabaja el corte antes de que llegue.</p></div>
+<div style="background:#d98200"><big>3–8 sem</big><h3>CW y HW</h3><p>Las tareas se cargan entre 3 y 8 semanas antes de la lección. El atraso repetido se lee como falta de responsabilidad.</p></div>
+<div style="background:var(--qa)"><big>90 días</big><h3>AutoQA</h3><p>Promedia todas tus clases de los últimos 90 días. Un QA en Malo lleva tu rating final a Malo.</p></div>
+</div>
+</div></section>
+
+<style>
+.sec{border-top:1px solid var(--line)}
+.shead{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(20px,4vw,48px);align-items:center}
+.shead svg{width:100%;height:auto;max-height:300px}
+.tag{display:inline-block;font-weight:800;font-size:14px;border-radius:999px;padding:5px 12px;margin-bottom:12px;color:#fff}
+.goal{border-radius:16px;padding:16px 20px;font-weight:700;margin-top:8px;max-width:68ch}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin:16px 0}
+.box{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px 20px}
+.box h4{font-family:Fredoka,sans-serif;font-weight:600;font-size:19px;margin:0 0 6px}
+.box p{margin:0}
+.ba{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;margin:18px 0}
+.ba>div{border-radius:18px;padding:18px 20px}
+.ba .no{background:light-dark(#fff0f0,#2e1618)}.ba .si{background:light-dark(#ebfaf1,#11291c)}
+.ba b{display:block;font-family:Fredoka,sans-serif;font-weight:600;font-size:18px;margin-bottom:4px}
+.ba .no b{color:#d6363b}.ba .si b{color:#1c8a4e}
+.ba p{margin:0}
+@media(max-width:640px){.shead,.ba{grid-template-columns:minmax(0,1fr)}}
+.note{border-radius:16px;padding:16px 20px;margin:16px 0;max-width:80ch;font-weight:600}
+.warn{background:light-dark(#fff1f1,#2e1618);border:2px solid #ff8a8d}
+.ok{background:light-dark(#ecfaf2,#11291c);border:2px solid #63cf8f}
+.tip{background:light-dark(#fff8e0,#2a2410);border:2px solid #ffd666}
+.note::before{display:block;font-family:Fredoka,sans-serif;font-size:15px;margin-bottom:2px}
+.warn::before{content:"Ojo";color:#d6363b}.ok::before{content:"Para recordar";color:#1c8a4e}.tip::before{content:"Tip";color:#b07d00}
+ol.steps{list-style:none;padding:0;margin:16px 0;display:grid;gap:12px;counter-reset:s}
+ol.steps li{counter-increment:s;display:grid;grid-template-columns:48px minmax(0,1fr);gap:14px;align-items:start;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px}
+ol.steps li::before{content:counter(s);display:grid;place-items:center;width:48px;height:48px;border-radius:50%;color:#fff;font-family:Fredoka,sans-serif;font-size:22px;background:var(--c,var(--brand))}
+ol.steps b{display:block;font-family:Fredoka,sans-serif;font-weight:600;font-size:18px}
+details{background:var(--card);border:1px solid var(--line);border-radius:16px;margin:10px 0}
+summary{cursor:pointer;padding:14px 18px;font-weight:800;min-height:44px;list-style-position:outside}
+summary:focus-visible{outline:3px solid var(--brand);outline-offset:2px;border-radius:16px}
+details>div{padding:0 18px 14px}
+.check{list-style:none;padding:0;margin:12px 0;display:grid;gap:8px}
+.check label{display:flex;gap:12px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px;cursor:pointer;min-height:44px}
+.check input{width:22px;height:22px;flex:none;margin-top:2px;accent-color:var(--c,var(--brand))}
+.check input:checked+span{text-decoration:line-through;color:var(--soft)}
+.prog{font-weight:800;color:var(--soft);font-size:15px}
+table{border-collapse:collapse;width:100%;background:var(--card);border-radius:16px;overflow:hidden}
+th,td{padding:11px 14px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-family:Fredoka,sans-serif;font-weight:600;color:#fff;background:var(--c,var(--brand))}
+.tw{margin:16px 0;border-radius:16px;border:1px solid var(--line);overflow:hidden}
+.vid{display:flex;gap:14px;align-items:center;text-decoration:none;color:inherit;background:var(--card);border:2px solid var(--c,var(--brand));border-radius:18px;padding:14px 18px;margin:12px 0;max-width:620px}
+.vid:hover,.vid:focus-visible{background:var(--c,var(--brand));color:#fff;outline:none}
+.vid svg{flex:none;width:44px;height:44px}
+.vid b{display:block;font-family:Fredoka,sans-serif;font-weight:600;font-size:18px}
+.vid span{font-size:15px}
+</style>
+
+<!-- ===================== ASISTENCIA ===================== -->
+<section class="band sec" id="asistencia" style="--c:var(--att)"><div class="wrap">
+<div class="shead">
+<div>
+<span class="tag" style="background:var(--att)">Métrica · Attendance</span>
+<h2>Asistencia: un estudiante que sabe que lo extrañaste, vuelve</h2>
+<p>La asistencia no es un dato administrativo que alguien más recoge: <strong>es tuya</strong>. Mide qué porcentaje de tus estudiantes está en clase, lección tras lección. El mínimo esperado es <strong>80%</strong>.</p>
+<p class="goal" style="background:var(--att-t)">Objetivo: salir con una rutina concreta para saber cuándo revisas, qué haces el mismo día que alguien falta y cómo recupera la lección perdida.</p>
+</div>
+<svg viewBox="0 0 420 300" role="img" aria-label="Calendario semanal con asistencias marcadas y una ausencia que recibe un mensaje el mismo día">
+<rect x="20" y="30" width="300" height="240" rx="20" fill="#2b8ef0"/>
+<rect x="20" y="30" width="300" height="56" rx="20" fill="#1a6fcc"/><rect x="20" y="66" width="300" height="20" fill="#1a6fcc"/>
+<circle cx="80" cy="30" r="8" fill="#0f4a8a"/><circle cx="260" cy="30" r="8" fill="#0f4a8a"/>
+<text x="170" y="66" text-anchor="middle" font-family="Fredoka" font-weight="600" font-size="22" fill="#fff">Mi semana</text>
+<g font-family="Fredoka" font-size="15" fill="#fff" text-anchor="middle"><text x="62" y="112">Lun</text><text x="124" y="112">Mar</text><text x="186" y="112">Mié</text><text x="248" y="112">Jue</text></g>
+<g><rect x="38" y="124" width="48" height="48" rx="12" fill="#fff"/><path d="M50 148l9 9 16-18" stroke="#22a55e" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="100" y="124" width="48" height="48" rx="12" fill="#fff"/><path d="M112 148l9 9 16-18" stroke="#22a55e" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="162" y="124" width="48" height="48" rx="12" fill="#fff"/><path d="M175 137l22 22M197 137l-22 22" stroke="#ff5a5f" stroke-width="6" stroke-linecap="round"/>
+<rect x="224" y="124" width="48" height="48" rx="12" fill="#fff"/><path d="M236 148l9 9 16-18" stroke="#22a55e" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="38" y="190" width="48" height="48" rx="12" fill="#ffffff55"/><rect x="100" y="190" width="48" height="48" rx="12" fill="#ffffff55"/><rect x="162" y="190" width="48" height="48" rx="12" fill="#fff"/><path d="M174 214l9 9 16-18" stroke="#22a55e" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/><rect x="224" y="190" width="48" height="48" rx="12" fill="#ffffff55"/></g>
+<g transform="translate(250 96)"><path d="M40 0h110a18 18 0 0 1 18 18v40a18 18 0 0 1-18 18H70l-22 20 4-20h-12a18 18 0 0 1-18-18V18A18 18 0 0 1 40 0z" fill="#ffc93c"/><text x="95" y="32" text-anchor="middle" font-family="Nunito" font-weight="800" font-size="14" fill="#2a2300">¡Te extrañé hoy!</text><text x="95" y="54" text-anchor="middle" font-family="Nunito" font-weight="700" font-size="12" fill="#2a2300">Esto vimos en clase…</text></g>
+<text x="186" y="262" text-anchor="middle" font-family="Nunito" font-weight="800" font-size="12" fill="#fff">regresó a la siguiente clase</text>
+</svg>
+</div>
+
+<div class="ba"><div class="no"><b>Lo que suele pasar</b><p>El tutor se entera de que un estudiante lleva tres clases sin venir cuando ya lleva tres clases sin venir. Para entonces perdió el hilo del proyecto y volver le da pereza.</p></div><div class="si"><b>Lo que buscamos</b><p>El tutor detecta la primera ausencia el mismo día, contacta, y el estudiante regresa sabiendo qué se perdió y cómo lo va a recuperar.</p></div></div>
+
+<h3>Cómo se mide</h3>
+<div class="cols">
+<div class="box"><h4>Mínimo: 80%</h4><p>Por debajo de esa cifra entras al seguimiento.</p></div>
+<div class="box"><h4>Por lección, no por mes</h4><p>Una semana floja se nota de inmediato.</p></div>
+<div class="box"><h4>Se marca en automático</h4><p>La asistencia ya queda en verde sola. Tu trabajo no es marcarla: es actuar sobre quien faltó.</p></div>
+</div>
+<p class="note warn">Que la asistencia sea automática no significa que se cuide sola. El error más común es mirarla solo al final de la semana: para entonces ya perdiste la señal temprana de quién se está desconectando.</p>
+
+<h3>Tu rutina de revisión</h3>
+<ol class="steps">
+<li><div><b>El mismo día de la ausencia</b>Si alguien faltó, contáctalo hoy. Un mensaje el mismo día se responde; uno de tres días después ya compite con la vergüenza de haber faltado.</div></li>
+<li><div><b>Una vez por semana</b>Mira tus grupos completos: quién acumula ausencias, quién bajó el ritmo, quién no responde. Esa lista es tu trabajo de la semana.</div></li>
+</ol>
+
+<h3>Qué haces cuando alguien falta</h3>
+<p>No todas las ausencias son iguales. Responder igual a todas es lo que hace que el seguimiento se sienta como una tarea infinita.</p>
+<details open><summary>Faltó una vez y responde</summary><div><p>Es el caso fácil y el que más se descuida. Escríbele el mismo día: qué se hizo en clase, qué necesita mirar antes de la próxima, y confirma que viene. <strong>Con eso normalmente se resuelve.</strong></p></div></details>
+<details><summary>Falta seguido pero responde</summary><div><p>Hay una causa que todavía no conoces: horario, transporte, un tema del curso que se le atragantó o algo de casa. Pregunta directamente. Si la causa es de horario o de grupo, escálalo: no lo resuelves solo, pero sí eres quien lo detecta.</p></div></details>
+<details><summary>No responde, o responde y no viene</summary><div><p><strong>Esto es estado crítico.</strong> Es el escalón anterior a la deserción, y ya no es solo asistencia: es retención. Registra el caso, involucra a quien corresponda según el protocolo del equipo, y no lo dejes reposar.</p></div></details>
+
+<h3>Estado crítico</h3>
+<p>Es el estudiante que <strong>no responde por WhatsApp</strong>, o que <strong>responde pero no vuelve a clase</strong>. Son los dos casos que terminan en baja si nadie los toca.</p>
+<ul class="check" data-k="att-crit">
+<li><label><input type="checkbox"><span>Lo contacté directamente, no solo por el grupo</span></label></li>
+<li><label><input type="checkbox"><span>Intenté por más de un canal antes de darlo por perdido</span></label></li>
+<li><label><input type="checkbox"><span>Dejé registro de cada intento y de la respuesta (o de la falta de respuesta)</span></label></li>
+<li><label><input type="checkbox"><span>Escalé el caso porque después de mis intentos sigue sin volver</span></label></li>
+<li><label><input type="checkbox"><span>Le dije concretamente qué se perdió y cómo lo recupera</span></label></li>
+</ul>
+
+<h3>Recuperar lo perdido</h3>
+<p>Un estudiante que vuelve y no entiende nada, vuelve a faltar. Por eso la recuperación es parte de la asistencia.</p>
+<div class="cols">
+<div class="box"><h4>Ten claro qué se perdió</h4><p>No "la lección 6", sino qué hizo el grupo y en qué punto del proyecto quedaron.</p></div>
+<div class="box"><h4>Dale un camino corto</h4><p>Lo mínimo indispensable para seguir la próxima clase, no todo el contenido.</p></div>
+<div class="box"><h4>Recíbelo sin reproches</h4><p>Nada de comentarios sobre la ausencia. El objetivo es que vuelva, no que se justifique.</p></div>
+</div>
+<p class="note ok">Un estudiante que sabe que alguien notó que faltó, vuelve. En la práctica, esa es casi toda la métrica.</p>
+
+<h3>Tu checklist de la semana <span class="prog" data-for="att-week"></span></h3>
+<ul class="check" data-k="att-week">
+<li><label><input type="checkbox"><span>Revisé cada día quién faltó, sin excepción</span></label></li>
+<li><label><input type="checkbox"><span>Contacté el mismo día a quien faltó</span></label></li>
+<li><label><input type="checkbox"><span>Revisé mis grupos completos y armé mi lista de la semana</span></label></li>
+<li><label><input type="checkbox"><span>Identifiqué a mis estudiantes en estado crítico y actué sobre cada uno</span></label></li>
+<li><label><input type="checkbox"><span>Cada estudiante que volvió sabía qué se perdió y cómo recuperarlo</span></label></li>
+</ul>
+</div></section>
+
+<!-- ===================== RETENCIÓN ===================== -->
+<style>
+.per{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:18px 0}
+.per>div{border-radius:20px;padding:20px;background:var(--ret-t);border:2px solid var(--ret)}
+.per h4{font-family:Fredoka,sans-serif;font-weight:600;font-size:22px;margin:0 0 2px;color:var(--ret)}
+.per em{font-style:normal;font-weight:800;display:block;margin-bottom:8px}
+.per p{margin:0 0 .6em;font-size:16px}
+@media(max-width:820px){.per{grid-template-columns:minmax(0,1fr)}}
+.bars{display:grid;gap:14px;margin:16px 0}
+.bars .row{display:grid;grid-template-columns:90px minmax(0,1fr);gap:12px;align-items:center}
+.bars .row b{font-family:Fredoka,sans-serif;font-weight:600}
+.track{position:relative;height:44px;border-radius:12px;background:light-dark(#f2f4f9,#1d2540);overflow:hidden}
+.seg{position:absolute;top:0;bottom:0;display:flex;align-items:center;justify-content:flex-end;padding-right:6px;font-size:13px;font-weight:800;color:#fff;white-space:nowrap}
+.legend{display:flex;flex-wrap:wrap;gap:14px;font-size:14px;font-weight:700;color:var(--soft)}
+.legend i{display:inline-block;width:14px;height:14px;border-radius:4px;vertical-align:-2px;margin-right:6px}
+</style>
+<section class="band sec" id="retencion" style="--c:var(--ret);background:var(--ret-t)"><div class="wrap">
+<div class="shead">
+<div>
+<span class="tag" style="background:var(--ret)">Métrica · Retentions</span>
+<h2>Retención: dónde se te van dice por qué se te van</h2>
+<p>De los estudiantes que empiezan un tramo del curso contigo, <strong>cuántos siguen ahí al final</strong>. Cada estudiante que llega al corte cuenta como se quedó (1) o se fue (0), y tu porcentaje es el promedio.</p>
+<p>Es la métrica más importante del rating porque funciona como <strong>portero</strong>: puedes tener QA excelente y asistencia perfecta, pero si un periodo queda en Malo, el rating final queda en Malo.</p>
+</div>
+<svg viewBox="0 0 420 300" role="img" aria-label="Camino en tres colinas con banderas de Periodo 1, 2 y 3, cada una más alta que la anterior">
+<rect x="0" y="0" width="420" height="300" rx="24" fill="#bdebd0"/>
+<circle cx="350" cy="60" r="30" fill="#ffc93c"/>
+<path d="M0 230Q70 170 140 210T280 170T420 120V300H0z" fill="#7fd4a2"/>
+<path d="M0 260Q90 220 170 245T330 215T420 200V300H0z" fill="#22a55e"/>
+<path d="M30 280Q120 250 150 222T250 190T360 150" fill="none" stroke="#fff" stroke-width="10" stroke-linecap="round" stroke-dasharray="2 16"/>
+<g font-family="Fredoka" font-weight="600" font-size="16" fill="#fff" text-anchor="middle">
+<line x1="110" y1="236" x2="110" y2="186" stroke="#18213a" stroke-width="4"/><path d="M110 186h40l-8 12 8 12h-40z" fill="#2b8ef0"/><text x="128" y="204">P1</text>
+<line x1="230" y1="198" x2="230" y2="140" stroke="#18213a" stroke-width="4"/><path d="M230 140h40l-8 12 8 12h-40z" fill="#f59e0b"/><text x="248" y="158">P2</text>
+<line x1="350" y1="156" x2="350" y2="94" stroke="#18213a" stroke-width="4"/><path d="M350 94h40l-8 12 8 12h-40z" fill="#9b4df0"/><text x="368" y="112">P3</text></g>
+<g font-family="Nunito" font-weight="800" font-size="13" fill="#0e4b2a" text-anchor="middle"><text x="110" y="262">adaptación</text><text x="232" y="226">hábito</text><text x="350" y="186">lealtad</text></g>
+</svg>
+</div>
+
+<h3>Los tres periodos y lo que te dicen</h3>
+<p>El periodo en el que pierdes estudiantes es un <strong>diagnóstico</strong>. No es lo mismo perder en el primero que en el tercero.</p>
+<div class="per">
+<div><h4>Periodo 1</h4><em>Es adaptación</em><p>El estudiante llegó, probó y no se quedó. Casi siempre apunta a la <strong>primera lección (M1L1)</strong>: no hubo enganche, o quedó mal ubicado en edad o nivel.</p><p><strong>Qué hacer:</strong> cuida la M1L1 como si fuera la única clase del curso, y si alguien quedó fuera de nivel, dilo pronto.</p></div>
+<div><h4>Periodo 2</h4><em>Es hábito</em><p>Ya te conoció y aun así se fue. Apunta a <strong>monotonía</strong>: clases predecibles, poco dinamismo, o demora en revisarle classwork y homework.</p><p><strong>Qué hacer:</strong> rompe la rutina cada tanto y ponte al día con las revisiones.</p></div>
+<div><h4>Periodo 3</h4><em>Es lealtad</em><p>Lleva medio curso contigo y se va al final. Es <strong>desgaste de la relación</strong> o falta de manejo de expectativas sobre qué sigue.</p><p><strong>Qué hacer:</strong> en el último tramo habla del futuro: qué viene, qué va a poder hacer, por qué vale la pena seguir.</p></div>
+</div>
+
+<h3>Dónde se corta cada curso</h3>
+<p>Cada periodo tiene una <strong>ventana</strong>: el tramo donde la salida de un estudiante cuenta como pérdida de ese periodo.</p>
+<div class="tw scroll"><table class="stack"><thead><tr><th>Curso</th><th>Periodo 1</th><th>Periodo 2</th><th>Periodo 3</th></tr></thead><tbody>
+<tr><td><strong>32 lecciones</strong></td><td>L1–10 · ventana hasta L6</td><td>L11–18 · ventana hasta L13</td><td>L19–32 · ventana hasta L25</td></tr>
+<tr><td><strong>40 lecciones</strong></td><td>L1–13 · ventana hasta L8</td><td>L14–25 · ventana hasta L18</td><td>L26–40 · ventana hasta L34</td></tr>
+<tr><td><strong>64 lecciones</strong></td><td>L1–20 · ventana hasta L11</td><td>L21–40 · ventana hasta L31</td><td>L41–64 · ventana hasta L52</td></tr>
+<tr><td><strong>80 lecciones</strong></td><td>L1–26 · ventana hasta L14</td><td>L27–60 · ventana hasta L40</td><td>L61–80 · ventana hasta L70</td></tr>
+</tbody></table></div>
+<p class="note tip">Para entrar en la cuenta, el estudiante necesita un mínimo de lecciones contigo: 3 en un curso de 32, 4 en uno de 40, 7 en uno de 64 y 8 en uno de 80. Por debajo de eso, ni suma ni resta.</p>
+
+<h3>Las metas en LatAm este trimestre</h3>
+<p>Los umbrales cambian por región y se recalculan cada trimestre. Fíjate: <strong>la exigencia sube en cada periodo</strong>.</p>
+<div class="legend"><span><i style="background:#9fe0b9"></i>OK</span><span><i style="background:#3fbf77"></i>Bueno</span><span><i style="background:#14783f"></i>Increíble</span><span><i style="background:light-dark(#f2f4f9,#1d2540);border:1px solid var(--line)"></i>Malo (debajo del OK)</span></div>
+<div class="bars" id="retbars"></div>
+<p class="note ok">El sistema redondea hacia arriba: un 89.5% se cuenta como 90%. No pierdas el sueño por un decimal.</p>
+
+<h3>Qué te penaliza y qué no</h3>
+<p>No toda salida cuenta en contra, y saberlo cambia cómo lees tu número.</p>
+<div class="cols">
+<div class="box" style="border:2px solid #ff8a8d"><h4 style="color:#d6363b">Cuenta en contra (0)</h4><p>Abandonó el curso · pidió reembolso · se puso en pausa por razones que no son vacaciones ni salud.</p></div>
+<div class="box" style="border:2px solid #63cf8f"><h4 style="color:#1c8a4e">Cuenta como retenido (1)</h4><p>Pausa por salud · transferido porque Kodland cerró o reorganizó el grupo · volvió después de una pausa · se graduó.</p></div>
+<div class="box" style="border:2px solid var(--line)"><h4>No cuenta (sale del cálculo)</h4><p>Pausa por vacaciones o viaje · cambio de tutor · no alcanzó el mínimo de lecciones contigo.</p></div>
+</div>
+<p class="note warn">Que un caso deba salir del cálculo no significa que salga solo. Si un estudiante se fue de vacaciones o lo movieron por una razón interna, repórtalo: es la diferencia entre un 0 que no te correspondía y un caso neutro.</p>
+
+<h3>Trabaja el corte antes de que llegue</h3>
+<div class="ba"><div class="no"><b>Lo que suele pasar</b><p>El tutor se entera de su retención cuando el periodo ya cerró. Los que se iban a ir ya se fueron.</p></div><div class="si"><b>Lo que buscamos</b><p>El tutor sabe qué grupos cierran periodo pronto, identifica quién está en riesgo y trabaja esos casos antes del corte.</p></div></div>
+<ol class="steps">
+<li><div><b>Mira qué grupos están por cerrar periodo</b>Los cortes se ven venir. Tu TL los revisa con 14 a 30 días de margen: pídele esa lista o llévala tú.</div></li>
+<li><div><b>Identifica el riesgo dentro de esos grupos</b>Quién viene faltando, quién dejó de entregar, quién ya no participa.</div></li>
+<li><div><b>Trabaja esos casos primero</b>Un estudiante en riesgo a tres clases del corte vale más de tu atención que uno estable a mitad de periodo.</div></li>
+</ol>
+<a class="vid" href="https://drive.google.com/file/d/1pjWncMsuTzHsQo1amiQbM1JpxQrp7_JE/view" target="_blank" rel="noopener"><svg viewBox="0 0 44 44"><circle cx="22" cy="22" r="22" fill="#22a55e"/><path d="M18 14l12 8-12 8z" fill="#fff"/></svg><div><b>Video: Retención en la práctica</b><span>Los tres periodos, cómo leer dónde se van y cómo trabajar el corte.</span></div></a>
+
+<h3>Tu checklist <span class="prog" data-for="ret"></span></h3>
+<ul class="check" data-k="ret">
+<li><label><input type="checkbox"><span>Sé en qué periodo está cada uno de mis grupos</span></label></li>
+<li><label><input type="checkbox"><span>Sé cuáles cierran periodo en las próximas semanas</span></label></li>
+<li><label><input type="checkbox"><span>Tengo identificados los estudiantes en riesgo dentro de esos grupos</span></label></li>
+<li><label><input type="checkbox"><span>Cuido la M1L1 como la clase más importante del curso</span></label></li>
+<li><label><input type="checkbox"><span>Reviso CW y HW a tiempo, porque el atraso se paga en el Periodo 2</span></label></li>
+<li><label><input type="checkbox"><span>Reporto los casos que no deberían contarme en contra (vacaciones, traslados internos, cambio de tutor)</span></label></li>
+</ul>
+</div></section>
+
+<!-- ===================== CW & HW ===================== -->
+<style>
+.tl{margin:20px 0 8px}
+.tl .line{position:relative;height:64px;border-radius:16px;background:light-dark(#fff,#1d2540);border:2px solid var(--cw);overflow:hidden}
+.tl .on{position:absolute;left:0;top:0;bottom:0;width:62.5%;background:var(--cw);display:flex;align-items:center;padding-left:14px;color:#2a1a00;font-weight:800}
+.tl .off{position:absolute;left:62.5%;right:0;top:0;bottom:0;background:repeating-linear-gradient(135deg,transparent 0 8px,light-dark(#fde7b8,#3a2d12) 8px 16px);display:flex;align-items:center;justify-content:center;font-weight:800;font-size:14px;text-align:center;padding:0 6px}
+.tl .ticks{display:flex;justify-content:space-between;font-weight:800;font-size:14px;color:var(--soft);margin-top:6px}
+</style>
+<section class="band sec" id="tareas" style="--c:#d98200"><div class="wrap">
+<div class="shead">
+<div>
+<span class="tag" style="background:#d98200">Métrica · CW &amp; HW</span>
+<h2>Classwork y Homework: la métrica que se arregla con calendario</h2>
+<p>Revisa que el <strong>classwork y el homework estén subidos al LMS</strong>. No mide qué tan bonita es la tarea: mide que tú hayas hecho tu parte, a tiempo.</p>
+<p>Es la más fácil de arreglar, y por eso es la que peor se ve cuando está mal. No requiere convencer a nadie de nada: requiere una rutina.</p>
+</div>
+<svg viewBox="0 0 420 300" role="img" aria-label="Laptop con el LMS abierto mostrando tareas cargadas con un mes de adelanto y un reloj de bloque semanal">
+<rect x="0" y="0" width="420" height="300" rx="24" fill="#fff4dd"/>
+<rect x="60" y="60" width="260" height="170" rx="14" fill="#3a2a10"/><rect x="72" y="72" width="236" height="146" rx="6" fill="#fff"/>
+<rect x="30" y="230" width="320" height="18" rx="9" fill="#e8c27a"/>
+<rect x="84" y="84" width="212" height="22" rx="6" fill="#f59e0b"/><text x="96" y="100" font-family="Fredoka" font-weight="600" font-size="14" fill="#2a1a00">LMS · próximo mes</text>
+<g font-family="Nunito" font-weight="700" font-size="12" fill="#3a2a10">
+<rect x="84" y="114" width="212" height="22" rx="6" fill="#fff4dd"/><circle cx="98" cy="125" r="7" fill="#22a55e"/><text x="112" y="129">Lección 9 · cargada</text>
+<rect x="84" y="142" width="212" height="22" rx="6" fill="#fff4dd"/><circle cx="98" cy="153" r="7" fill="#22a55e"/><text x="112" y="157">Lección 10 · cargada</text>
+<rect x="84" y="170" width="212" height="22" rx="6" fill="#fff4dd"/><circle cx="98" cy="181" r="7" fill="#22a55e"/><text x="112" y="185">Lección 11 · cargada</text>
+<rect x="84" y="198" width="140" height="14" rx="5" fill="#fde7b8"/></g>
+<g transform="translate(340 100)"><circle r="54" fill="#f59e0b"/><circle r="44" fill="#fff"/><path d="M0-30V0l20 12" stroke="#3a2a10" stroke-width="6" fill="none" stroke-linecap="round"/><path d="M0 0L0-44A44 44 0 0 1 38 22Z" fill="#f59e0b" opacity=".3"/><text y="74" text-anchor="middle" font-family="Nunito" font-weight="800" font-size="13" fill="#7a4d00">bloque fijo</text></g>
+</svg>
+</div>
+
+<h3>La ventana: entre 3 y 8 semanas antes</h3>
+<p>Las tareas deben estar cargadas <strong>entre 3 y 8 semanas antes</strong> de la lección. No es un plazo después de la clase: es preparación por adelantado.</p>
+<div class="tl"><div class="line"><div class="on">Lo que revisa el sistema</div><div class="off">Últimas 3 semanas: margen a tu favor</div></div><div class="ticks"><span>8 semanas antes</span><span>3 semanas antes</span><span>Día de la lección</span></div></div>
+<p>El sistema revisa una ventana de 8 semanas, pero <strong>ignora a propósito las 3 más recientes</strong>. Ese colchón existe para que a nadie lo marquen como incumplido por algo que todavía está en un plazo razonable.</p>
+<p class="note warn">Lo que ves hoy en tu métrica es lo que pasó hace más de tres semanas. Si corriges tu rutina esta semana, el número tarda en moverse. No es que no funcione: así está diseñada la ventana.</p>
+
+<h3>Por qué pesa más de lo que parece</h3>
+<p>Un puntaje bajo aislado se trabaja con acompañamiento. Pero <strong>el incumplimiento repetido en CW y HW se lee como falta de responsabilidad</strong>, y eso por sí solo puede llevar a periodo de prueba, aunque tu calidad de enseñanza esté bien y ninguna otra métrica esté en Malo.</p>
+<div class="ba"><div class="no"><b>Cómo se ve desde afuera</b><p>Un tutor al que le recuerdan tres veces que suba las tareas y sigue sin subirlas. No es que no sepa: es que no lo prioriza. Eso queda documentado.</p></div><div class="si"><b>Cómo se ve resuelto</b><p>Un tutor con un bloque fijo semanal para dejar cargado lo del siguiente mes. Nadie le recuerda nada y su métrica no vuelve a aparecer en la revisión.</p></div></div>
+
+<h3>La conexión con retención</h3>
+<p>El atraso en revisar es <strong>una de las causas típicas de las bajas en el Periodo 2</strong>. Desde el estudiante: hizo el trabajo, lo entregó y nadie lo miró. La próxima vez lo hace con menos ganas. A la tercera deja de hacerlo, y poco después deja de venir.</p>
+<p class="note ok">Ponerte al día con las revisiones te arregla dos métricas al tiempo. Es el mejor rendimiento por esfuerzo de todo el rating.</p>
+
+<h3>La rutina que lo resuelve</h3>
+<ol class="steps">
+<li><div><b>Un bloque fijo a la semana</b>Mismo día, misma hora. Media hora suele bastar. Lo que no tiene hora asignada, no se hace.</div></li>
+<li><div><b>Trabaja con un mes de adelanto</b>No cargues lo de la próxima semana: carga lo del mes que viene. Así un imprevisto no te tumba la métrica.</div></li>
+<li><div><b>Revisa lo entregado en el mismo bloque</b>Ya estás en el LMS. Revisar y dejar retroalimentación es lo que hace que el estudiante siga entregando.</div></li>
+</ol>
+
+<h3>Tu checklist <span class="prog" data-for="cw"></span></h3>
+<ul class="check" data-k="cw">
+<li><label><input type="checkbox"><span>Tengo un bloque fijo en la semana para el LMS</span></label></li>
+<li><label><input type="checkbox"><span>Lo del próximo mes ya está cargado, no solo lo de la próxima clase</span></label></li>
+<li><label><input type="checkbox"><span>Reviso lo que entregaron y les dejo retroalimentación</span></label></li>
+<li><label><input type="checkbox"><span>No dependo de que me recuerden: la rutina va sola</span></label></li>
+<li><label><input type="checkbox"><span>Entiendo que lo que arregle hoy se verá en unas semanas, no mañana</span></label></li>
+</ul>
+</div></section>
+
+<!-- ===================== QA ===================== -->
+<style>
+.qab{display:flex;height:72px;border-radius:16px;overflow:hidden;margin:18px 0 6px}
+.qab div{display:flex;flex-direction:column;justify-content:center;padding:0 10px;color:#fff;font-weight:800;font-size:14px;line-height:1.2}
+.qab small{font-weight:700;font-size:13px;opacity:.95}
+.qan{font-size:14px;color:var(--soft);font-weight:700}
+</style>
+<section class="band sec" id="qa" style="--c:var(--qa);background:var(--qa-t)"><div class="wrap">
+<div class="shead">
+<div>
+<span class="tag" style="background:var(--qa)">Métrica · QA</span>
+<h2>AutoQA: la calidad que se construye clase a clase</h2>
+<p>AutoQA evalúa la <strong>calidad pedagógica de tus lecciones</strong> de forma automática. No es una muestra ni una visita sorpresa: revisa <strong>todas tus lecciones de los últimos 90 días</strong> y saca un promedio.</p>
+<p>Una clase floja aislada no te hunde, pero <strong>una buena clase esta semana tampoco borra un mes malo</strong>. Esta métrica se mueve despacio en las dos direcciones.</p>
+</div>
+<svg viewBox="0 0 420 300" role="img" aria-label="Calendario de 90 días con muchas clases, cada una sumando al promedio de AutoQA">
+<rect x="0" y="0" width="420" height="300" rx="24" fill="#e4d2ff"/>
+<g id="dots"></g>
+<rect x="250" y="70" width="150" height="160" rx="20" fill="#9b4df0"/>
+<text x="325" y="110" text-anchor="middle" font-family="Nunito" font-weight="800" font-size="14" fill="#f1e6ff">promedio</text>
+<text x="325" y="160" text-anchor="middle" font-family="Fredoka" font-weight="600" font-size="44" fill="#fff">90</text>
+<text x="325" y="186" text-anchor="middle" font-family="Nunito" font-weight="800" font-size="14" fill="#f1e6ff">días de clases</text>
+<path d="M228 150h16" stroke="#9b4df0" stroke-width="5" stroke-linecap="round"/><path d="M238 142l8 8-8 8" fill="none" stroke="#9b4df0" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+</div>
+
+<h3>Las bandas</h3>
+<div class="qab">
+<div style="flex:14;background:#5b5f73">Terrible<small>&lt;14%</small></div>
+<div style="flex:20;background:#e2484d">Malo<small>15–34%</small></div>
+<div style="flex:30;background:#e8a300;color:#2a1a00">OK<small>35–64%</small></div>
+<div style="flex:25;background:#3fae6a">Bueno<small>65–89%</small></div>
+<div style="flex:11;background:#9b4df0">Increíble<small>≥90%</small></div>
+</div>
+<p class="qan">La banda de Bueno es ancha a propósito: no se espera perfección en cada clase, se espera consistencia.</p>
+
+<p class="note warn" style="font-size:18px">Si tu QA queda en Malo, tu rating final queda en Malo, aunque tu retención, tu asistencia y tus tareas estén perfectas. QA no se compensa con nada: entra directo al resultado final. Si estás trabajando esta métrica, es lo más urgente de tu rating.</p>
+
+<h3>Qué pasa cuando tu QA baja</h3>
+<p>Cuando un QA queda en OK, tu TL <strong>ve una o dos de tus grabaciones completas</strong>. No es para auditarte: es para encontrar el punto débil concreto, porque un promedio no dice qué arreglar.</p>
+<div class="cols">
+<div class="box"><h4>Pacing</h4><p>La clase va tan lenta que sobra tiempo, o tan rápida que la mitad del grupo se queda atrás.</p></div>
+<div class="box"><h4>Engagement</h4><p>El tutor explica bien pero el grupo está en silencio, sin participar ni preguntar.</p></div>
+<div class="box"><h4>Manejo del aula</h4><p>Se pierde el control del ritmo, o un par de estudiantes acaparan toda la clase.</p></div>
+</div>
+<p class="note tip">Casi siempre es un punto débil recurrente, no muchos a la vez. Encontrar el tuyo vale más que intentar mejorar todo al mismo tiempo.</p>
+
+<h3>La conexión con la primera lección</h3>
+<p>Cuando se pierden estudiantes en el Periodo 1 de retención, lo primero que se revisa son <strong>las notas de AutoQA de las primeras clases</strong>. La M1L1 decide si el estudiante quiere volver: una M1L1 bien hecha te mejora QA y retención al tiempo.</p>
+
+<h3>Cómo se sube una métrica que se mueve despacio</h3>
+<ol class="steps">
+<li><div><b>Encuentra tu punto débil, no todos</b>Pide la revisión de una grabación con tu TL y sal con un solo punto concreto. Uno bien trabajado mueve el promedio más que cinco a medias.</div></li>
+<li><div><b>Aplícalo en todas las clases, no en una</b>Como es un promedio de 90 días, cuenta el cambio sostenido. Una clase excelente no mueve la aguja.</div></li>
+<li><div><b>Cuida especialmente las M1L1</b>Son las que más pesan: en QA y en la retención del Periodo 1.</div></li>
+<li><div><b>Ten paciencia con el número</b>Lo primero que vas a notar es el aula, no el tablero.</div></li>
+</ol>
+</div></section>
+
+<!-- ===================== CLASE AMAZING ===================== -->
+<style>
+.amz{background:#2b1a52;color:#fff}
+.amz h2,.amz h3{color:#fff}
+.amz p{color:#e3dcf5}
+.quote{font-family:Fredoka,sans-serif;font-weight:500;font-size:clamp(24px,3.4vw,36px);line-height:1.2;max-width:28ch;margin:10px 0 24px;color:var(--sun)}
+.gold{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin:20px 0 10px}
+.gold div{background:#3d2770;border-radius:18px;padding:18px 16px}
+.gold b{display:block;font-family:Fredoka,sans-serif;font-weight:600;font-size:21px;color:var(--sun);margin-bottom:6px}
+.gold p{margin:0;font-size:15px}
+.gold svg{width:40px;height:40px;margin-bottom:8px}
+@media(max-width:980px){.gold{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.gold{grid-template-columns:minmax(0,1fr)}}
+.flow{display:flex;gap:6px;overflow-x:auto;padding:6px 0 12px;scroll-snap-type:x mandatory}
+.flow a{flex:none;scroll-snap-align:start;background:#fff;color:#2b1a52;text-decoration:none;border-radius:999px;padding:10px 16px;font-weight:800;font-size:15px;min-height:44px;display:flex;align-items:center;gap:8px}
+.flow a span{display:grid;place-items:center;width:24px;height:24px;border-radius:50%;background:var(--qa);color:#fff;font-size:13px}
+.moment{background:#fff;color:#18213a;border-radius:22px;padding:clamp(18px,3vw,28px);margin:16px 0}
+.moment h3{color:#2b1a52;margin-top:0}
+.moment p{color:#3a4260}
+.moment ul{margin:0 0 1em;padding-left:1.2em}
+.moment li{margin:.25em 0}
+.say{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px;margin:12px 0}
+.say>div{border-radius:16px;padding:14px 16px}
+.say .y{background:#ebfaf1}.say .n{background:#fff0f0}
+.say b{display:block;font-family:Fredoka,sans-serif;font-weight:600;margin-bottom:4px}
+.say .y b{color:#1c8a4e}.say .n b{color:#d6363b}
+.say q{display:block;margin:.3em 0;font-style:italic}
+@media(max-width:640px){.say{grid-template-columns:minmax(0,1fr)}}
+.formula{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:10px 0 14px}
+.formula span{background:#f3eaff;color:#5b23b3;font-weight:800;border-radius:12px;padding:8px 14px}
+.formula i{font-style:normal;font-weight:800;color:#9b4df0}
+.moment .tipx{background:#fff8e0;border-radius:14px;padding:12px 16px;font-weight:600;margin:10px 0 0}
+.moment .vid{--c:#9b4df0;color:#18213a;background:#faf6ff}
+.moment .vid:hover,.moment .vid:focus-visible{color:#fff;background:#9b4df0}
+.links{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;margin-top:20px}
+.links a{display:block;background:var(--sun);color:#2a2300;text-decoration:none;border-radius:20px;padding:20px;font-weight:700}
+.links a b{display:block;font-family:Fredoka,sans-serif;font-weight:600;font-size:21px}
+.links a.w{background:#fff;color:#2b1a52}
+</style>
+<section class="band amz" id="amazing" style="--c:var(--qa)"><div class="wrap">
+<h2>La guía para dar una clase Amazing</h2>
+<p class="quote">No enseñes para pasar QA. Enseña de una forma que haga que el estudiante quiera volver a tu próxima clase.</p>
+<p>Una clase Amazing no es decir frases específicas ni seguir un guion rígido. Es aquella en la que el estudiante se siente conectado, entiende qué va a aprender, participa, piensa, practica, recibe feedback, reconoce que aprendió y sabe qué viene después.</p>
+
+<h3>La regla de oro: cinco preguntas antes, durante y después de cada clase</h3>
+<div class="gold">
+<div><svg viewBox="0 0 40 40"><path d="M20 34S5 25 5 15a8 8 0 0 1 15-4 8 8 0 0 1 15 4c0 10-15 19-15 19z" fill="#ff5a5f"/></svg><b>¿Conecté?</b><p>¿Sintió que interactuaba conmigo y no que solo seguía una presentación?</p></div>
+<div><svg viewBox="0 0 40 40"><circle cx="20" cy="18" r="13" fill="#ffc93c"/><rect x="14" y="30" width="12" height="6" rx="2" fill="#fff"/><path d="M15 18h10M20 13v10" stroke="#2b1a52" stroke-width="3" stroke-linecap="round"/></svg><b>¿Lo hice pensar?</b><p>¿Le hice preguntas abiertas para que razonara, explicara y decidiera?</p></div>
+<div><svg viewBox="0 0 40 40"><rect x="6" y="10" width="28" height="20" rx="4" fill="#2b8ef0"/><path d="M14 17l-4 3 4 3M26 17l4 3-4 3M22 15l-4 10" stroke="#fff" stroke-width="2.5" fill="none" stroke-linecap="round"/></svg><b>¿Lo hice hacer?</b><p>¿Tuvo oportunidades reales de practicar y aplicar lo aprendido?</p></div>
+<div><svg viewBox="0 0 40 40"><path d="M6 8h28v18H18l-8 7v-7H6z" fill="#22a55e"/><path d="M13 17l4 4 9-8" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><b>¿Lo ayudé a mejorar?</b><p>¿Mi feedback le dejó claro qué hizo bien y qué puede mejorar?</p></div>
+<div><svg viewBox="0 0 40 40"><path d="M20 4c8 5 10 14 7 22h-14c-3-8-1-17 7-22z" fill="#fff"/><circle cx="20" cy="15" r="3.5" fill="#9b4df0"/><path d="M13 26l-5 6h8M27 26l5 6h-8" fill="#ff5a5f"/><path d="M17 30l3 7 3-7" fill="#ffc93c"/></svg><b>¿Le di continuidad?</b><p>¿Sabe qué aprendió, qué tarea tiene y qué hará en la próxima clase?</p></div>
+</div>
+
+<h3>Los momentos de la clase</h3>
+<div class="flow">
+<a href="#m1"><span>1</span>Saludo</a><a href="#m2"><span>2</span>Clase anterior</a><a href="#m3"><span>3</span>Revisión de tarea</a><a href="#m4"><span>4</span>Objetivo</a><a href="#m5"><span>5</span>Instrucciones</a><a href="#m6"><span>6</span>Participación</a><a href="#m7"><span>7</span>Feedback</a><a href="#m8"><span>8</span>Comprobar</a><a href="#m9"><span>9</span>Cierre</a><a href="#m10"><span>10</span>Tarea</a><a href="#m11"><span>11</span>Próxima clase</a>
+</div>
+
+<div class="moment" id="m1"><h3>1 · Saludo y calentamiento</h3>
+<p>Genera un ambiente cómodo, cercano y positivo antes del contenido, para que el estudiante se sienta escuchado y con ganas de participar.</p>
+<ul><li>Saluda a los estudiantes y pregunta cómo están</li><li>Haz al menos una pregunta de conversación o interés personal</li><li>Crea un ambiente amigable antes de empezar</li></ul>
+<div class="say"><div class="y"><b>Mejor</b><q>¡Hola, Mateo! ¿Cómo estás? ¿Qué tal estuvo tu semana?</q></div><div class="n"><b>No es suficiente</b><q>Hola chicos. ¿Me escuchan? Comencemos.</q></div></div>
+<p class="tipx">No necesitas una conversación larga: unos segundos de interacción genuina bastan. Lo importante es que el estudiante perciba que te interesa.</p>
+<a class="vid" href="https://drive.google.com/file/d/16v2upbocyyEfkNwWP9iDk4U5B72mZD2v/view" target="_blank" rel="noopener"><svg viewBox="0 0 44 44"><circle cx="22" cy="22" r="22" fill="#9b4df0"/><path d="M18 14l12 8-12 8z" fill="#fff"/></svg><div><b>Video: saludo y calentamiento en acción</b><span>Grabación real de una clase</span></div></a>
+</div>
+
+<div class="moment" id="m2"><h3>2 · Conectar con la clase anterior</h3>
+<p>Refuerza lo aprendido, activa lo que ya saben y los prepara para los nuevos conceptos.</p>
+<ul><li>¿Qué parte del proyecto creamos?</li><li>¿Para qué utilizamos esta herramienta?</li><li>¿Cuándo usarías esta herramienta?</li><li>¿Qué hicimos la última vez?</li></ul>
+<p class="tipx">Usa preguntas que no se respondan con un "sí" o "no". Haz la pregunta y dale tiempo para pensar: no respondas por él.</p>
+<a class="vid" href="https://drive.google.com/file/d/18ZFbnIQN7IM4w0lsb_3gXAB0u3nMm-VO/view" target="_blank" rel="noopener"><svg viewBox="0 0 44 44"><circle cx="22" cy="22" r="22" fill="#9b4df0"/><path d="M18 14l12 8-12 8z" fill="#fff"/></svg><div><b>Video: conectar con la clase anterior</b><span>Grabación real de una clase</span></div></a>
+</div>
+
+<div class="moment" id="m3"><h3>3 · Revisión de la tarea</h3>
+<p>Te deja ver el progreso, resolver dudas y relacionar lo trabajado en casa con lo nuevo. Pregunta: <strong>¿Tuviste algún problema?</strong> · <strong>¿Qué cambiarías de lo que hiciste?</strong></p>
+<div class="say"><div class="y" style="grid-column:1/-1"><b>Ejemplo de feedback sobre la tarea</b><q>Vi que terminaste tu personaje. Me gustó mucho cómo elegiste los colores y organizaste los elementos. Para mejorarlo, podríamos trabajar más en los detalles. Hoy vamos a usar este personaje para crear la siguiente parte del proyecto.</q></div></div>
+<p>Si no hizo la tarea, no lo señales ni lo hagas sentir mal. Con empatía, invítalo a hacerla y explícale cómo esa práctica le ayuda a avanzar más fácil en las próximas clases.</p>
+<a class="vid" href="https://drive.google.com/file/d/1qNqJXXcbe0vEEA_KP6PmoKfYNYfDKz-W/view" target="_blank" rel="noopener"><svg viewBox="0 0 44 44"><circle cx="22" cy="22" r="22" fill="#9b4df0"/><path d="M18 14l12 8-12 8z" fill="#fff"/></svg><div><b>Video: revisión de tarea en acción</b><span>Grabación real de una clase</span></div></a>
+</div>
+
+<div class="moment" id="m4"><h3>4 · Objetivo de la clase</h3>
+<p>Explica de forma clara qué aprenderán, practicarán o crearán, para que entiendan el propósito de la sesión.</p>
+<div class="formula"><span>HOY VAMOS A</span><i>+</i><span>ACCIÓN</span><i>+</i><span>RESULTADO</span></div>
+<p>El estudiante debe poder responder: ¿qué voy a hacer?, ¿qué voy a aprender?, ¿para qué me sirve?</p>
+</div>
+
+<div class="moment" id="m5"><h3>5 · Instrucciones claras y por pasos</h3>
+<p>Breves, fáciles de seguir y adaptadas al nivel. Que sepa qué hacer, cómo, qué va primero y qué después. Usa lenguaje sencillo, sin términos técnicos innecesarios, y ejemplos de la vida real cuando ayuden.</p>
+<div class="say"><div class="n"><b>Evita</b><q>Usaremos una condición.</q></div><div class="y"><b>Mejor</b><q>Si el personaje toca la moneda, ¿qué debería pasar?</q></div></div>
+<p class="tipx"><strong>No des demasiadas instrucciones juntas.</strong> "Creen una variable, conéctenla al bloque de puntuación, cambien el valor a 10, añadan el condicional y hagan que aparezca el mensaje…" El estudiante olvida el primer paso antes de llegar al último.</p>
+</div>
+
+<div class="moment" id="m6"><h3>6 · Participación amplia</h3>
+<p>Involucra a distintos estudiantes, no solo a los que participan solos, para que todos puedan expresarse y mostrar lo que aprenden.</p>
+<div class="say"><div class="y"><b>Mejor</b><q>Scarlett, ¿qué cambiarías?</q><q>Alba, ¿estás de acuerdo? ¿Por qué?</q><q>Martín, ¿qué podemos hacer en esta parte del proyecto?</q></div><div class="n"><b>Evitar</b><q>¿Alguien sabe?</q></div></div>
+</div>
+
+<div class="moment" id="m7"><h3>7 · Feedback útil para el aprendizaje</h3>
+<p>Elogiar es importante, pero siempre con un motivo concreto: qué hizo bien y qué puede mejorar.</p>
+<div class="say"><div class="y"><b>Mejor</b><q>Muy bien. Usaste correctamente el condicional porque ahora el personaje solo pierde una vida cuando recibe daño. Ahora intenta agregar un mensaje cuando pierda la vida.</q><q>Me gustó que probaras otra solución cuando la primera no funcionó.</q></div><div class="n"><b>No basta con</b><q>Muy bien</q><q>Perfecto</q><q>Excelente</q></div></div>
+<p class="tipx">No elogies solo el resultado. Reconoce también el proceso: "Buena decisión experimentar con diferentes posiciones."</p>
+</div>
+
+<div class="moment" id="m8"><h3>8 · Comprobar la comprensión</h3>
+<p>"¿Entendiste?" o "¿Todo claro?" no demuestran comprensión, y pueden hacer que digan que sí aunque tengan dudas. Pide que expliquen, muestren, comparen, modifiquen o apliquen.</p>
+<ul><li>¿Por qué utilizamos este bloque?</li><li>¿Qué crees que ocurrirá si cambiamos este número?</li><li>Muéstrame dónde lo colocarías</li><li>¿Cómo se lo explicarías a un amigo?</li></ul>
+</div>
+
+<div class="moment" id="m9"><h3>9 · Cierre de la clase</h3>
+<p>Momento para reflexionar. Deja que el estudiante responda: el tutor no debería hacer todo el resumen.</p>
+<ul><li>¿Qué aprendimos hoy? ¿Qué conseguimos crear?</li><li>¿Qué fue lo más fácil? ¿Y lo más difícil?</li><li>¿Qué aprendiste hoy que antes no sabías?</li></ul>
+<div class="formula"><span>QUÉ HIZO</span><i>+</i><span>QUÉ APRENDIÓ</span><i>+</i><span>PARA QUÉ SIRVE</span></div>
+</div>
+
+<div class="moment" id="m10"><h3>10 · Tarea para la próxima clase</h3>
+<p>Explica qué deben hacer, qué se espera que logren y cómo pueden hacerlo.</p>
+<div class="say"><div class="y"><b>Mejor</b><q>Para la próxima clase termina la animación de tu personaje y prueba tres movimientos diferentes. Guarda el proyecto porque lo usaremos para crear la siguiente parte del juego.</q></div><div class="n"><b>Evitar</b><q>No olviden hacer la tarea. En la plataforma está toda la información.</q></div></div>
+</div>
+
+<div class="moment" id="m11"><h3>11 · Continuidad de la próxima clase</h3>
+<p>Cuenta qué aprenderán, construirán o practicarán, y genera curiosidad por lo que viene.</p>
+<div class="say"><div class="y" style="grid-column:1/-1"><b>Ejemplo</b><q>La próxima clase vamos a utilizar nuestro personaje para crear los enemigos del juego.</q></div></div>
+</div>
+
+<h3>Checklist de la clase Amazing <span class="prog" data-for="amz" style="color:#cbbff0"></span></h3>
+<ul class="check" data-k="amz" style="--c:var(--qa)">
+<li><label style="background:#3d2770;border-color:#55399a"><input type="checkbox"><span>Saludé y generé un ambiente cercano antes de entrar al contenido</span></label></li>
+<li><label style="background:#3d2770;border-color:#55399a"><input type="checkbox"><span>Conecté con la clase anterior y revisé la tarea sin hacer sentir mal a nadie</span></label></li>
+<li><label style="background:#3d2770;border-color:#55399a"><input type="checkbox"><span>Dije el objetivo con la fórmula "hoy vamos a + acción + resultado"</span></label></li>
+<li><label style="background:#3d2770;border-color:#55399a"><input type="checkbox"><span>Di instrucciones breves y por pasos, no todas juntas</span></label></li>
+<li><label style="background:#3d2770;border-color:#55399a"><input type="checkbox"><span>Repartí la participación entre varios estudiantes</span></label></li>
+<li><label style="background:#3d2770;border-color:#55399a"><input type="checkbox"><span>Mi feedback explicó qué hizo bien y qué puede mejorar, no solo "muy bien"</span></label></li>
+<li><label style="background:#3d2770;border-color:#55399a"><input type="checkbox"><span>Comprobé que entendieron pidiéndoles explicar o aplicar</span></label></li>
+<li><label style="background:#3d2770;border-color:#55399a"><input type="checkbox"><span>Cerré dejando que el estudiante resumiera qué aprendió</span></label></li>
+<li><label style="background:#3d2770;border-color:#55399a"><input type="checkbox"><span>Dejé tarea concreta y adelanté qué viene en la próxima clase</span></label></li>
+<li><label style="background:#3d2770;border-color:#55399a"><input type="checkbox"><span>Sé cuál es mi punto débil concreto en AutoQA</span></label></li>
+</ul>
+<div class="links">
+<a href="https://erazoandres.github.io/ListCheckTutor/" target="_blank" rel="noopener"><b>Checklist interactivo en vivo</b>Cronometra tu clase de 60 o 90 minutos y te va marcando estos puntos en tiempo real.</a>
+<a class="w" href="https://drive.google.com/file/d/1V9HhbqJj39Ekiv2ORAyrrEPZOYefL_ki/view" target="_blank" rel="noopener"><b>Checklist en imagen</b>La lista completa de la clase Amazing, de un vistazo, para tenerla a mano.</a>
+</div>
+</div></section>
+
+<!-- ===================== CASOS ===================== -->
+<style>
+.cases{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px;margin-top:20px}
+.case{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:20px;display:flex;flex-direction:column}
+.case .k{font-weight:800;font-size:14px;border-radius:999px;padding:4px 12px;color:#fff;align-self:flex-start;margin-bottom:10px}
+.case p{font-size:16px}
+.case .opts{display:grid;gap:8px;margin:4px 0 10px}
+.case button{font:inherit;font-size:15px;text-align:left;background:light-dark(#f4f6fb,#1d2540);color:var(--ink);border:2px solid transparent;border-radius:12px;padding:10px 12px;cursor:pointer;min-height:44px}
+.case button:hover{border-color:var(--line)}
+.case button:focus-visible{outline:3px solid var(--brand);outline-offset:2px}
+.case button.right{background:#dff6e8;border-color:#3fae6a;color:#0e4b2a}
+.case button.wrong{background:#ffe9ea;border-color:#e2484d;color:#7a1518}
+.case .fb{display:none;border-radius:12px;padding:12px 14px;background:light-dark(#fff8e0,#2a2410);font-size:15px}
+.case.done .fb{display:block}
+</style>
+<section class="band" id="casos"><div class="wrap">
+<h2>Casos prácticos: ¿qué harías tú?</h2>
+<p class="lead">Situaciones reales del día a día. Elige una opción y mira la explicación.</p>
+<div class="cases" id="cases"></div>
+</div></section>
+
+<style>
+footer{background:var(--brand);color:#fff;padding-block:28px}
+footer p{margin:0;color:#e6eeff}
+footer b{font-family:Fredoka,sans-serif;font-weight:600;font-size:20px;color:#fff}
+</style>
+<footer class="band"><div class="wrap"><b>Wiki de métricas</b><p>Si algo no te queda claro, llévalo a la Open Room o escríbele a tu Team Leader por el canal de seguimiento.</p></div></footer>
+
+<script>
+{
+const ret=[["Periodo 1",71.5,77,86],["Periodo 2",80.3,85,91],["Periodo 3",85,89,95]];
+const lo=60,sc=v=>((v-lo)/(100-lo)*100);
+document.getElementById('retbars').innerHTML=ret.map(([n,ok,g,a])=>`<div class="row"><b>${n}</b><div class="track">
+<div class="seg" style="left:${sc(ok)}%;width:${sc(g)-sc(ok)}%;background:#9fe0b9;color:#0e4b2a">${ok}%</div>
+<div class="seg" style="left:${sc(g)}%;width:${sc(a)-sc(g)}%;background:#3fbf77">${g}%</div>
+<div class="seg" style="left:${sc(a)}%;right:0;background:#14783f">${a}%</div></div></div>`).join('')+'<div class="legend" style="justify-content:space-between;padding-left:102px"><span>60%</span><span>80%</span><span>100%</span></div>';
+
+const dots=document.getElementById('dots');let s='';
+for(let r=0;r<6;r++)for(let c=0;c<7;c++){const v=(r*7+c)%9;const col=v===4?'#e2484d':v%3===0?'#c9a6ff':'#9b4df0';s+=`<rect x="${26+c*30}" y="${46+r*36}" width="22" height="26" rx="6" fill="${col}"/>`}
+dots.innerHTML=s;
+
+const store={get(k){try{return JSON.parse(localStorage.getItem(k)||'null')}catch(e){return null}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+document.querySelectorAll('.check').forEach(ul=>{
+  const k='wiki-chk-'+ul.dataset.k,boxes=[...ul.querySelectorAll('input')],saved=store.get(k)||[];
+  const prog=document.querySelector(`.prog[data-for="${ul.dataset.k}"]`);
+  const upd=()=>{if(prog)prog.textContent=`· ${boxes.filter(b=>b.checked).length} de ${boxes.length}`};
+  boxes.forEach((b,i)=>{b.id=k+'-'+i;b.checked=!!saved[i];b.addEventListener('change',()=>{store.set(k,boxes.map(x=>x.checked));upd()})});
+  upd();
+});
+
+const C=[
+["Asistencia","var(--att)","Es viernes y recién ves que dos estudiantes faltaron el martes y nadie los contactó. ¿Qué haces?",["Nada, la asistencia es automática y ya quedó registrada","Les escribo hoy y desde el lunes reviso cada día quién faltó","Espero a ver si vienen a la próxima clase","Le pido a mi TL que los contacte él"],1,"Que la asistencia se marque sola no hace el seguimiento por ti. Contáctalos ya, pero el problema es la rutina: revisar cada día quién faltó te da la señal temprana de quién se desconecta."],
+["Asistencia","var(--att)","Un estudiante faltó por primera vez y te respondió: \"sí profe, estaba enfermo, la próxima voy\". ¿Qué le respondes?",["Nada más, ya confirmó que viene","Le recuerdo que la asistencia es importante","Le cuento qué hicimos, qué necesita mirar antes de la próxima y le confirmo que lo espero","Le paso la grabación completa para que la vea entera"],2,"Si llega perdido, la próxima ausencia está a la vuelta. Dale el camino corto. Pedirle 90 minutos de video a alguien que estuvo enfermo casi garantiza que no lo vea."],
+["Retención","var(--ret)","Estás bien en Periodo 1 y 3, pero en Periodo 2 estás por debajo del umbral. ¿Qué te dice ese patrón?",["Que tu primera lección no engancha","Que las clases se volvieron monótonas o vas atrasado revisando CW y HW","Que no manejas las expectativas sobre qué sigue","Que te asignaron estudiantes de nivel equivocado"],1,"El Periodo 2 es formación de hábito: apunta a monotonía o demoras en revisar el trabajo. M1L1 y nivel se ven en el Periodo 1; expectativas, en el Periodo 3."],
+["Retención","var(--ret)","Estás en LatAm y tu retención del Periodo 3 cerró en 89.5%. ¿En qué banda quedas?",["Malo, porque estás por debajo de 95%","OK, porque pasas 85% pero no llegas a 89%","Bueno, porque pasas el 89% y además el sistema redondea hacia arriba","Increíble, porque el Periodo 3 tiene el umbral más bajo"],2,"El Periodo 3 pide ≥95% para Increíble, ≥89% para Bueno y ≥85% para OK. Con 89.5% quedas en Bueno. Y ojo: el Periodo 3 es el más exigente, no el más suave."],
+["CW y HW","#d98200","Llevas dos semanas poniéndote al día con el LMS y tu métrica sigue igual de baja. ¿Qué pasa?",["El sistema no registró lo que subí","El sistema ignora las últimas 3 semanas, así que aún no se refleja","Los cambios solo se ven al final del trimestre","Lo incumplido ya no se puede recuperar"],1,"El sistema revisa 8 semanas pero ignora las 3 más recientes. Lo que ves hoy es la foto de hace más de tres semanas. Tu trabajo sí cuenta; solo tarda en aparecer."],
+["CW y HW","#d98200","Un tutor tiene QA y asistencia en Bueno, pero lleva un mes sin subir CW y HW y su TL ya se lo recordó dos veces. ¿Cómo se lee?",["No pasa nada si las otras métricas están bien","Como falta de responsabilidad, que puede llevar a periodo de prueba","Su rating baja automáticamente a Malo","Hay que esperar a que otra métrica caiga"],1,"El incumplimiento repetido pese a los recordatorios se lee como falta de compromiso, un criterio de periodo de prueba por sí solo. No baja el rating automáticamente, pero cambia cómo se lee el caso."],
+["AutoQA","var(--qa)","Un tutor tiene retención, asistencia y tareas en Increíble, pero su QA quedó en Malo. ¿Cuál es su rating final?",["Increíble, porque tres de cuatro están al máximo","Bueno, porque las otras compensan","Malo, porque un QA en Malo hunde el rating final","OK, porque se promedian"],2,"Un QA en Malo lleva el rating final a Malo, sin importar lo demás. Por eso merece atención prioritaria cuando está en riesgo."],
+["AutoQA","var(--qa)","Diste una clase excelente el martes y el miércoles tu QA no cambió. ¿Por qué?",["AutoQA evalúa solo una muestra","Promedia todas las lecciones de 90 días; una clase sola casi no mueve el número","Las mejoras se cargan al cierre del mes","AutoQA solo mide la opinión de los estudiantes"],1,"AutoQA evalúa todas tus lecciones de los últimos 90 días. Lo que mueve el número es el cambio sostenido en todas las clases."]
+];
+const esc=t=>t.replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
+const box=document.getElementById('cases');
+box.innerHTML=C.map(([k,col,q,o],i)=>`<div class="case" data-i="${i}"><span class="k" style="background:${col}">${k}</span><p>${esc(q)}</p><div class="opts">${o.map((t,j)=>`<button type="button" id="c${i}o${j}" data-j="${j}">${esc(t)}</button>`).join('')}</div><div class="fb">${esc(C[i][5])}</div></div>`).join('');
+box.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const card=b.closest('.case'),c=C[+card.dataset.i][4];
+  card.querySelectorAll('button').forEach(x=>x.classList.remove('right','wrong'));
+  b.classList.add(+b.dataset.j===c?'right':'wrong');card.querySelector(`[data-j="${c}"]`).classList.add('right');card.classList.add('done')});
+
+const links=[...document.querySelectorAll('nav.top a')],secs=links.map(a=>document.querySelector(a.getAttribute('href')));
+const io=new IntersectionObserver(es=>{es.forEach(en=>{if(en.isIntersecting){const i=secs.indexOf(en.target);links.forEach((l,j)=>l.classList.toggle('on',j===i))}})},{rootMargin:'-40% 0px -55% 0px'});
+secs.forEach(s=>s&&io.observe(s));
+}
+</script>
+</body>
+</html>
